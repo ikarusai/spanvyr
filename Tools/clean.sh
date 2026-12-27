@@ -1,5 +1,5 @@
 #!/bin/bash
-# Rebuild and compare a private snapshot with IP denied for every tested tool.
+# Rebuild a trusted source snapshot. Deny IP to the tests and example programs.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 here="$PWD"
@@ -25,8 +25,11 @@ if [[ $# -gt 0 ]]; then
 fi
 offline Tools/ci.sh
 offline python3 -B Tests/integrations.py
-offline Tools/test.sh --cpu
-offline python3 -B Tools/build.py
+# Xcode's macro host creates its own sandbox, which macOS cannot nest.
+# Keep Swift compilation separate from the IP-restricted test process.
+Tools/test.sh --build-only
+offline Build/StudioTests --cpu
+python3 -B Tools/build.py
 codesign --verify --strict "./IKARUS SPANVYR.app"
 for item in before.json before.md after.json after.md beam.stl fixture.obj analysis.json candidates.csv corrected.spanvyr; do
     cmp "Build/CI/$item" "$here/Evidence/Fixture/$item"
@@ -59,4 +62,4 @@ if [[ "${STUDIO_CLEAN_WINDOW:-0}" == 1 ]]; then
     STUDIO_SNAPSHOTS=Build/Window python3 -B Tools/build.py --check workbench
     offline /usr/bin/env PYTHONPATH=SDK python3 -B Tests/code_edit.py --native Build/Window
 fi
-echo "PASS · clean offline app, native tests, SDK, CLI and MCP. Reproduced 9 fixture, 26 gantry and 12 shared code files byte for byte."
+echo "PASS · clean app build, offline native tests, SDK, CLI and MCP. Reproduced 9 fixture, 26 gantry and 12 shared code files byte for byte."

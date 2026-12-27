@@ -13,4 +13,7 @@ for file in Sources/Extensions/*.swift Sources/Documents/*.swift Sources/Renderi
 done
 xcrun swiftc -j 4 -swift-version 6 -warnings-as-errors -target "$(uname -m)-apple-macosx14.0" "${options[@]}" \
     "${sources[@]}" Tests/*.swift -o Build/StudioTests
+if [[ $# == 1 && "${1:-}" == "--build-only" ]]; then
+    exit 0
+fi
 Build/StudioTests "$@"

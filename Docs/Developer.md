@@ -130,7 +130,7 @@ Use `Build/spanvyr diff CURRENT --against PREVIOUS` or `current.diff(previous)` 
 
 The [workflow](../.github/workflows/requirements.yml) targets the [macOS 26 arm64 runner](https://docs.github.com/en/actions/reference/runners/github-hosted-runners). Pull requests, main pushes and manual dispatch run with read-only contents permission and no persisted checkout credentials. Commit-pinned actions install Python 3.12, then the job scans for secrets, checks locked tools, runs CPU regressions and independent calculations, rebuilds the app and checks the source ZIP. The review artifact contains only the source, inventory and checksums. No release, write token or signing key is configured. [View workflow runs](https://github.com/ikarusai/spanvyr/actions/workflows/requirements.yml).
 
-The first fixture intentionally fails. [Tools/ci.sh](../Tools/ci.sh) checks that condition before requiring a green revision and generates both revision comparisons under Build/CI. Run `Tools/clean.sh` after committing a local snapshot for a clean offline comparison of 47 deterministic files. Run the optional QA tools outside the source tree with network access for dependency advisories.
+The first fixture intentionally fails. [Tools/ci.sh](../Tools/ci.sh) checks that condition before requiring a green revision and generates both revision comparisons under Build/CI. Run `Tools/clean.sh` after committing a local snapshot to compare 47 deterministic outputs. Xcode runs its own macro sandbox during compilation. The example programs and CPU tests run with IP traffic denied. Run the optional QA tools outside the source tree with network access for dependency advisories.
 
 ```sh
 qa=$(mktemp -d)
