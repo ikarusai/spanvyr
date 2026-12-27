@@ -269,27 +269,6 @@
       ]
     },
     {
-      "type": "application",
-      "bom-ref": "actions/upload-artifact",
-      "name": "actions/upload-artifact",
-      "version": "7.0.2",
-      "scope": "excluded",
-      "description": "CI only, external action",
-      "licenses": [
-        {
-          "license": {
-            "name": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "website",
-          "url": "https://github.com/actions/upload-artifact/tree/cf430e030ddbb5b0abf93d22962f4752f3646cd9"
-        }
-      ]
-    },
-    {
       "type": "library",
       "bom-ref": "PyPI/ast-serialize",
       "name": "PyPI/ast-serialize",

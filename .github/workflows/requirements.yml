@@ -60,13 +60,12 @@ jobs:
           python3 Tools/package.py --check
           (cd Deliverables && shasum -a 256 -c SHA256SUMS)
           Tools/clean.sh Deliverables/IKARUS-SPANVYR-0.5.0-Source.zip
-      - name: Keep the source, inventory and checksums for review
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: spanvyr-source-${{ github.sha }}
-          path: |
-            Deliverables/*-Source.zip
-            Deliverables/SourceFiles.txt
-            Deliverables/SHA256SUMS
-          if-no-files-found: error
-          retention-days: 7
+      - name: Record verified source checksums
+        run: |
+          {
+            echo '### Reproducible source package'
+            echo
+            echo '```text'
+            cat Deliverables/SHA256SUMS
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

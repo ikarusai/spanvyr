@@ -38,7 +38,7 @@ record("Gitleaks", "8.30.1", "QA secret scanner", "MIT", "https://github.com/git
 for action, sha, version in re.findall(r"uses: (actions/[a-z-]+)@([0-9a-f]{40}) # v([0-9.]+)",
                                        (root/".github/workflows/requirements.yml").read_text()):
     record(action, version, "CI only, external action", "MIT", f"https://github.com/{action}/tree/{sha}")
-if len(items) != 13:
+if len(items) != 12:
     raise ValueError("Review changed action pins")
 normalized = {"PSFL": "PSF-2.0", "Apache 2.0": "Apache-2.0"}
 fallback = {"markdown-it-py": "MIT", "mdurl": "MIT", "pathspec": "MPL-2.0",
