@@ -1,0 +1,433 @@
+{
+  "book" : {
+    "links" : [
+      {
+        "expression" : "span",
+        "field" : "length_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000001"
+      },
+      {
+        "expression" : "rail_width",
+        "field" : "width_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000001"
+      },
+      {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000002"
+      },
+      {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000003"
+      },
+      {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000004"
+      },
+      {
+        "expression" : "-half + 6",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000005"
+      },
+      {
+        "expression" : "rail_width",
+        "field" : "width_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000005"
+      },
+      {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000006"
+      },
+      {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000007"
+      },
+      {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000008"
+      },
+      {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000009"
+      },
+      {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000010"
+      },
+      {
+        "expression" : "half - 6",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000011"
+      },
+      {
+        "expression" : "rail_width",
+        "field" : "width_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000011"
+      },
+      {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000012"
+      },
+      {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000013"
+      },
+      {
+        "expression" : "span + 78",
+        "field" : "length_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000014"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000015"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000016"
+      },
+      {
+        "expression" : "guide",
+        "field" : "z_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000016"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000017"
+      },
+      {
+        "expression" : "-guide",
+        "field" : "z_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000017"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000018"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000019"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000020"
+      },
+      {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000021"
+      }
+    ],
+    "presets" : [
+      {
+        "inputs" : {
+          "rail_width" : 34,
+          "running_gap" : -1,
+          "span" : 320
+        },
+        "name" : "Tight fit"
+      },
+      {
+        "inputs" : {
+          "rail_width" : 34,
+          "running_gap" : 1.5,
+          "span" : 320
+        },
+        "name" : "Workshop"
+      },
+      {
+        "inputs" : {
+          "rail_width" : 34,
+          "running_gap" : 1.5,
+          "span" : 440
+        },
+        "name" : "Long span"
+      }
+    ],
+    "variables" : [
+      {
+        "expression" : "320.0",
+        "name" : "span"
+      },
+      {
+        "expression" : "34.0",
+        "name" : "rail_width"
+      },
+      {
+        "expression" : "-1.0",
+        "name" : "running_gap"
+      },
+      {
+        "expression" : "span / 2",
+        "name" : "half"
+      },
+      {
+        "expression" : "span / 10",
+        "name" : "carriage"
+      },
+      {
+        "expression" : "rail_width / 2 + 3 + running_gap",
+        "name" : "guide"
+      }
+    ]
+  },
+  "links" : [
+    {
+      "link" : {
+        "expression" : "span",
+        "field" : "length_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000001"
+      },
+      "mm" : 320,
+      "part" : "Crossbeam"
+    },
+    {
+      "link" : {
+        "expression" : "rail_width",
+        "field" : "width_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000001"
+      },
+      "mm" : 34,
+      "part" : "Crossbeam"
+    },
+    {
+      "link" : {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000002"
+      },
+      "mm" : -160,
+      "part" : "Left foot"
+    },
+    {
+      "link" : {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000003"
+      },
+      "mm" : -160,
+      "part" : "Left upright"
+    },
+    {
+      "link" : {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000004"
+      },
+      "mm" : -160,
+      "part" : "Left saddle"
+    },
+    {
+      "link" : {
+        "expression" : "-half + 6",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000005"
+      },
+      "mm" : -154,
+      "part" : "Left stop"
+    },
+    {
+      "link" : {
+        "expression" : "rail_width",
+        "field" : "width_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000005"
+      },
+      "mm" : 34,
+      "part" : "Left stop"
+    },
+    {
+      "link" : {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000006"
+      },
+      "mm" : -160,
+      "part" : "Left back pad"
+    },
+    {
+      "link" : {
+        "expression" : "-half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000007"
+      },
+      "mm" : -160,
+      "part" : "Left front pad"
+    },
+    {
+      "link" : {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000008"
+      },
+      "mm" : 160,
+      "part" : "Right foot"
+    },
+    {
+      "link" : {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000009"
+      },
+      "mm" : 160,
+      "part" : "Right upright"
+    },
+    {
+      "link" : {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000010"
+      },
+      "mm" : 160,
+      "part" : "Right saddle"
+    },
+    {
+      "link" : {
+        "expression" : "half - 6",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000011"
+      },
+      "mm" : 154,
+      "part" : "Right stop"
+    },
+    {
+      "link" : {
+        "expression" : "rail_width",
+        "field" : "width_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000011"
+      },
+      "mm" : 34,
+      "part" : "Right stop"
+    },
+    {
+      "link" : {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000012"
+      },
+      "mm" : 160,
+      "part" : "Right back pad"
+    },
+    {
+      "link" : {
+        "expression" : "half",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000013"
+      },
+      "mm" : 160,
+      "part" : "Right front pad"
+    },
+    {
+      "link" : {
+        "expression" : "span + 78",
+        "field" : "length_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000014"
+      },
+      "mm" : 398,
+      "part" : "Base plate"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000015"
+      },
+      "mm" : 32,
+      "part" : "Sled"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000016"
+      },
+      "mm" : 32,
+      "part" : "Front guide"
+    },
+    {
+      "link" : {
+        "expression" : "guide",
+        "field" : "z_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000016"
+      },
+      "mm" : 19,
+      "part" : "Front guide"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000017"
+      },
+      "mm" : 32,
+      "part" : "Rear guide"
+    },
+    {
+      "link" : {
+        "expression" : "-guide",
+        "field" : "z_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000017"
+      },
+      "mm" : -19,
+      "part" : "Rear guide"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000018"
+      },
+      "mm" : 32,
+      "part" : "Yoke"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000019"
+      },
+      "mm" : 32,
+      "part" : "Stem"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000020"
+      },
+      "mm" : 32,
+      "part" : "Test mass"
+    },
+    {
+      "link" : {
+        "expression" : "carriage",
+        "field" : "x_mm",
+        "part" : "E70A05D0-4EFD-4B58-8721-127000000021"
+      },
+      "mm" : 32,
+      "part" : "Front inlay"
+    }
+  ],
+  "revision" : "f43fb6eeded29722797cfe9f5e4cae62e35317f80a17907acbffe10c11d0483f",
+  "values" : {
+    "carriage" : 32,
+    "guide" : 19,
+    "half" : 160,
+    "rail_width" : 34,
+    "running_gap" : -1,
+    "span" : 320
+  }
+}

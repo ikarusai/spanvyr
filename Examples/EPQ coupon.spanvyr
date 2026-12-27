@@ -1,0 +1,44 @@
+{
+  "id" : "45712110-C197-4AC0-8041-000100000000",
+  "note" : "Synthetic analytical example. No measured data.",
+  "parts" : [
+    {
+      "finish" : "cobalt",
+      "group" : "Components",
+      "hidden" : false,
+      "id" : "45712110-C197-4AC0-8041-000100000001",
+      "kind" : "beam",
+      "locked" : false,
+      "material" : {
+        "density" : 1240,
+        "limit" : 30000000,
+        "modulus" : 2500000000,
+        "name" : "Coupon · 2.5 GPa",
+        "poisson" : 0.35
+      },
+      "name" : "Reference bar",
+      "pose" : {
+        "angles" : [
+          0,
+          0,
+          0
+        ],
+        "origin" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "size" : {
+        "height" : 0.011,
+        "length" : 0.1,
+        "profile" : "solid",
+        "radius" : 0.02,
+        "wall" : 0.002,
+        "width" : 0.02
+      }
+    }
+  ],
+  "title" : "EPQ coupon",
+  "version" : 1
+}

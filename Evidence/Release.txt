@@ -1,0 +1,33 @@
+Python 3.9.6
+before FAIL 1.4034232807455664 mm 29.16480000000003 g
+after PASS 0.984165885773324 mm 43.30080000000001 g
+PASS · SDK, CLI, independent flange/web oracle, malformed input, reports, mesh exports and return codes
+PASS · typed Python project from scratch, reproducible UUIDs, box gap and simple span oracle
+Tight fit · 2 overlaps · Centre lift 0.50196 mm · checks FAIL
+Workshop · 0 overlaps · Centre lift 0.50196 mm · checks PASS
+Long span · 0 overlaps · Centre lift 1.30490 mm · checks FAIL
+PASS · Python syntax, shared assignments, comment preservation and code scope boundaries
+PASS · configuration ranking, span sweep and individual revision recovery
+PASS · linked designs, contact boundaries, independent envelope checks and SDK/CLI errors
+PASS · shared edit initial · FAIL · exit 1 · 53d360b6e96e07bf361bada32c1f630acbfdd1be0575d704df47f35229ee0c9b
+PASS · shared edit clear · PASS · exit 0 · 15c5a5ac433a36285d5d92b972269139d3dde15304dc9845e27a169ce564a2d3
+PASS · shared edit short · UNSUPPORTED · exit 1 · 68fe07bd5d39a638c2fe02e9360663b2dbd110d785a6df29b4f09d28e55ef936
+PASS · CLI and SDK matched all three model revisions, assignments, units, checks, JSON and Markdown
+PASS · legacy .structura formats 1, 2 and 3 preserve revisions and input bytes
+PASS · SDK and CLI refuse links, dangling outputs, pipes, folders, oversized reads and replacement
+PASS · depth 64 accepted, depth 65 rejected, quoted delimiters ignored
+PASS · malformed, duplicate, excessive nesting, nonfinite, unsupported version and code refusal, kernel disabled
+PASS · inclusive dimensional tolerance at the limit and rejection immediately outside
+PASS · CLI and SDK revision diffs, changed loads excluded, gantry 3/4 → 4/4 and fixture 4/5 → 5/5
+PASS · independent 21-piece mass, footprint, gap, peak travel, extreme-fiber stress and five design decisions
+PASS · scoped MCP parameter, envelope and fit tools with linked-edit rejection
+PASS · MCP stdio, handshake, scope denial, native report and simulation, no writes, independently reproduced proposal, calculator plugin
+PASS · shared edit initial · FAIL · exit 1 · 53d360b6e96e07bf361bada32c1f630acbfdd1be0575d704df47f35229ee0c9b
+PASS · shared edit clear · PASS · exit 0 · 15c5a5ac433a36285d5d92b972269139d3dde15304dc9845e27a169ce564a2d3
+PASS · shared edit short · UNSUPPORTED · exit 1 · 68fe07bd5d39a638c2fe02e9360663b2dbd110d785a6df29b4f09d28e55ef936
+PASS · app, CLI and SDK matched all three model revisions, assignments, units, checks, JSON and Markdown
+2 mm gap [('Tool gap', 'FAIL', 2.0000000000000018), ('Overall length', 'PASS', 82)]
+4 mm gap [('Tool gap', 'PASS', 3.9999999999999964), ('Overall length', 'PASS', 84)]
+6 mm gap [('Tool gap', 'PASS', 5.999999999999998), ('Overall length', 'FAIL', 86)]
+Kernel [('holeDiameter', 'PASS', 10), ('holeU', 'PASS', -45), ('holeV', 'PASS', -24)]
+PASS · moving only local X by 1 mm fails only the U location test

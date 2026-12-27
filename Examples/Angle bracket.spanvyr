@@ -1,0 +1,167 @@
+{
+  "id" : "45712110-C197-4AC0-8041-000200000000",
+  "note" : "One 18 mm extrusion. Try varying the dimensions in Edit sketch.",
+  "parts" : [
+    {
+      "finish" : "teal",
+      "group" : "Components",
+      "hidden" : false,
+      "id" : "45712110-C197-4AC0-8041-000200000001",
+      "kind" : "sketch",
+      "locked" : false,
+      "material" : {
+        "density" : 2700,
+        "limit" : 200000000,
+        "modulus" : 69000000000,
+        "name" : "Aluminium",
+        "poisson" : 0.33
+      },
+      "name" : "Angle section",
+      "pose" : {
+        "angles" : [
+          0,
+          0,
+          0
+        ],
+        "origin" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "size" : {
+        "height" : 0.04,
+        "length" : 0.04,
+        "profile" : "solid",
+        "radius" : 0.02,
+        "wall" : 0.003,
+        "width" : 0.018
+      },
+      "sketch" : {
+        "entities" : [
+          {
+            "closesLoop" : false,
+            "direction" : "Horizontal",
+            "end" : [
+              0.035,
+              -0.028
+            ],
+            "fixedLength" : 0.07,
+            "id" : "45712110-C197-4AC0-8041-440000000000",
+            "joinPrevious" : false,
+            "kind" : "Line",
+            "reverse" : false,
+            "rise" : 0.006,
+            "sameLength" : false,
+            "sides" : 6,
+            "start" : [
+              -0.035,
+              -0.028
+            ]
+          },
+          {
+            "closesLoop" : false,
+            "direction" : "Vertical",
+            "end" : [
+              0.035,
+              -0.012
+            ],
+            "fixedLength" : 0.016,
+            "id" : "45712110-C197-4AC0-8041-440000000001",
+            "joinPrevious" : true,
+            "kind" : "Line",
+            "reverse" : false,
+            "rise" : 0.006,
+            "sameLength" : false,
+            "sides" : 6,
+            "start" : [
+              0.035,
+              -0.028
+            ]
+          },
+          {
+            "closesLoop" : false,
+            "direction" : "Horizontal",
+            "end" : [
+              -0.017,
+              -0.012
+            ],
+            "fixedLength" : 0.052000000000000005,
+            "id" : "45712110-C197-4AC0-8041-440000000002",
+            "joinPrevious" : true,
+            "kind" : "Line",
+            "reverse" : true,
+            "rise" : 0.006,
+            "sameLength" : false,
+            "sides" : 6,
+            "start" : [
+              0.035,
+              -0.012
+            ]
+          },
+          {
+            "closesLoop" : false,
+            "direction" : "Vertical",
+            "end" : [
+              -0.017,
+              0.028
+            ],
+            "fixedLength" : 0.04,
+            "id" : "45712110-C197-4AC0-8041-440000000003",
+            "joinPrevious" : true,
+            "kind" : "Line",
+            "reverse" : false,
+            "rise" : 0.006,
+            "sameLength" : false,
+            "sides" : 6,
+            "start" : [
+              -0.017,
+              -0.012
+            ]
+          },
+          {
+            "closesLoop" : false,
+            "direction" : "Horizontal",
+            "end" : [
+              -0.035,
+              0.028
+            ],
+            "fixedLength" : 0.018000000000000002,
+            "id" : "45712110-C197-4AC0-8041-440000000004",
+            "joinPrevious" : true,
+            "kind" : "Line",
+            "reverse" : true,
+            "rise" : 0.006,
+            "sameLength" : false,
+            "sides" : 6,
+            "start" : [
+              -0.017,
+              0.028
+            ]
+          },
+          {
+            "closesLoop" : true,
+            "direction" : "Free",
+            "end" : [
+              -0.035,
+              -0.028
+            ],
+            "id" : "45712110-C197-4AC0-8041-440000000005",
+            "joinPrevious" : true,
+            "kind" : "Line",
+            "reverse" : false,
+            "rise" : 0.006,
+            "sameLength" : false,
+            "sides" : 6,
+            "start" : [
+              -0.035,
+              0.028
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "title" : "Angle bracket",
+  "version" : 1
+}

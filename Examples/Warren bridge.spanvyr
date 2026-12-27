@@ -1,0 +1,285 @@
+{
+  "id" : "45712110-C197-4AC0-8041-000400000000",
+  "note" : "Planar ideal pin joints. Axial bars only. No out-of-plane stability or buckling model.",
+  "parts" : [
+    {
+      "finish" : "cobalt",
+      "group" : "Components",
+      "hidden" : false,
+      "id" : "45712110-C197-4AC0-8041-000400000001",
+      "kind" : "truss",
+      "locked" : false,
+      "material" : {
+        "density" : 2700,
+        "limit" : 200000000,
+        "modulus" : 69000000000,
+        "name" : "Aluminium",
+        "poisson" : 0.33
+      },
+      "name" : "Warren truss",
+      "pose" : {
+        "angles" : [
+          0,
+          0,
+          0
+        ],
+        "origin" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "size" : {
+        "height" : 0.04,
+        "length" : 0.04,
+        "profile" : "solid",
+        "radius" : 0.0025,
+        "wall" : 0.003,
+        "width" : 0.04
+      },
+      "truss" : {
+        "bars" : [
+          {
+            "a" : 0,
+            "b" : 1
+          },
+          {
+            "a" : 1,
+            "b" : 2
+          },
+          {
+            "a" : 2,
+            "b" : 3
+          },
+          {
+            "a" : 3,
+            "b" : 4
+          },
+          {
+            "a" : 4,
+            "b" : 5
+          },
+          {
+            "a" : 5,
+            "b" : 6
+          },
+          {
+            "a" : 0,
+            "b" : 7
+          },
+          {
+            "a" : 7,
+            "b" : 1
+          },
+          {
+            "a" : 1,
+            "b" : 8
+          },
+          {
+            "a" : 8,
+            "b" : 2
+          },
+          {
+            "a" : 7,
+            "b" : 8
+          },
+          {
+            "a" : 2,
+            "b" : 9
+          },
+          {
+            "a" : 9,
+            "b" : 3
+          },
+          {
+            "a" : 8,
+            "b" : 9
+          },
+          {
+            "a" : 3,
+            "b" : 10
+          },
+          {
+            "a" : 10,
+            "b" : 4
+          },
+          {
+            "a" : 9,
+            "b" : 10
+          },
+          {
+            "a" : 4,
+            "b" : 11
+          },
+          {
+            "a" : 11,
+            "b" : 5
+          },
+          {
+            "a" : 10,
+            "b" : 11
+          },
+          {
+            "a" : 5,
+            "b" : 12
+          },
+          {
+            "a" : 12,
+            "b" : 6
+          },
+          {
+            "a" : 11,
+            "b" : 12
+          }
+        ],
+        "nodes" : [
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              -0.18,
+              -0.029
+            ],
+            "support" : "Pin"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              -0.12,
+              -0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              -0.06,
+              -0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              -120
+            ],
+            "point" : [
+              0,
+              -0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              0.06,
+              -0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              0.12,
+              -0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              0.18,
+              -0.029
+            ],
+            "support" : "Roller · Y fixed"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              -0.15,
+              0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              -0.09,
+              0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              -0.03,
+              0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              0.03,
+              0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              0.09,
+              0.029
+            ],
+            "support" : "Free"
+          },
+          {
+            "load" : [
+              0,
+              0
+            ],
+            "point" : [
+              0.15,
+              0.029
+            ],
+            "support" : "Free"
+          }
+        ]
+      }
+    }
+  ],
+  "title" : "Warren bridge",
+  "version" : 1
+}

@@ -1,0 +1,168 @@
+{
+  "after" : {
+    "center_m" : [
+      0.010004405151154461,
+      0.057285489065478645,
+      1.0208035575093996e-05
+    ],
+    "mass_kg" : 3.9103312000000003,
+    "results" : [
+      {
+        "actual" : 1.4999999999999978,
+        "explanation" : "Within tolerance. Margin 0.501 mm",
+        "method" : "Axis-aligned boxes · Euclidean gap, positive shared volume always fails",
+        "relation" : "≥",
+        "requirement" : {
+          "expected" : 1,
+          "id" : "Guide clearance",
+          "metric" : "clearance",
+          "other" : "E70A05D0-4EFD-4B58-8721-127000000016",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 398,
+        "explanation" : "Within tolerance. Margin 12.01 mm",
+        "method" : "World extent of all production primitives · analytic axis projections",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 410,
+          "id" : "Bench footprint",
+          "metric" : "assemblyX",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000000",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 0.5019607843137255,
+        "explanation" : "Within tolerance. Margin 0.0190392 mm · Centre lift at 160 mm",
+        "method" : "Euler–Bernoulli 0.3 · worst absolute analytical peak across primary and factored cases",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 0.52,
+          "id" : "Worst travel",
+          "metric" : "caseTravel",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 1.764705882352941,
+        "explanation" : "Within tolerance. Margin 0.236294 MPa · Centre lift at 160 mm",
+        "method" : "Euler–Bernoulli 0.3 · worst absolute analytical peak across primary and factored cases",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 2,
+          "id" : "Worst stress",
+          "metric" : "caseStress",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "PASS",
+        "unit" : "MPa"
+      }
+    ],
+    "revision" : "4a22cedd76c7b7def530804a19417c9f2b1f80db12ec834594f9e3e98a362ea6",
+    "status" : "PASS"
+  },
+  "before" : {
+    "center_m" : [
+      0.010004405151154461,
+      0.057285489065478645,
+      1.0208035575093996e-05
+    ],
+    "mass_kg" : 3.9103312000000003,
+    "results" : [
+      {
+        "actual" : 0,
+        "explanation" : "Shared volume 720.00 mm³. Overlap fails even at a zero gap limit.",
+        "method" : "Axis-aligned boxes · Euclidean gap, positive shared volume always fails",
+        "relation" : "≥",
+        "requirement" : {
+          "expected" : 1,
+          "id" : "Guide clearance",
+          "metric" : "clearance",
+          "other" : "E70A05D0-4EFD-4B58-8721-127000000016",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "FAIL",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 398,
+        "explanation" : "Within tolerance. Margin 12.01 mm",
+        "method" : "World extent of all production primitives · analytic axis projections",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 410,
+          "id" : "Bench footprint",
+          "metric" : "assemblyX",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000000",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 0.5019607843137255,
+        "explanation" : "Within tolerance. Margin 0.0190392 mm · Centre lift at 160 mm",
+        "method" : "Euler–Bernoulli 0.3 · worst absolute analytical peak across primary and factored cases",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 0.52,
+          "id" : "Worst travel",
+          "metric" : "caseTravel",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 1.764705882352941,
+        "explanation" : "Within tolerance. Margin 0.236294 MPa · Centre lift at 160 mm",
+        "method" : "Euler–Bernoulli 0.3 · worst absolute analytical peak across primary and factored cases",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 2,
+          "id" : "Worst stress",
+          "metric" : "caseStress",
+          "part" : "E70A05D0-4EFD-4B58-8721-127000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "PASS",
+        "unit" : "MPa"
+      }
+    ],
+    "revision" : "53d360b6e96e07bf361bada32c1f630acbfdd1be0575d704df47f35229ee0c9b",
+    "status" : "FAIL"
+  },
+  "components" : [
+    {
+      "change" : "Changed",
+      "details" : [
+        "Placement or parent changed"
+      ],
+      "id" : "E70A05D0-4EFD-4B58-8721-127000000016",
+      "name" : "Front guide"
+    },
+    {
+      "change" : "Changed",
+      "details" : [
+        "Placement or parent changed"
+      ],
+      "id" : "E70A05D0-4EFD-4B58-8721-127000000017",
+      "name" : "Rear guide"
+    }
+  ],
+  "parametersChanged" : true,
+  "viewsChanged" : false
+}

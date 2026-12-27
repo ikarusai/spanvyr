@@ -1,0 +1,6 @@
+p_span = 320
+p_rail_width = 34
+p_running_gap = 1.5  # guide clearance in mm
+p_half = p_span / 2
+p_carriage = p_span / 10
+p_guide = p_rail_width / 2 + 3 + p_running_gap

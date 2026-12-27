@@ -1,0 +1,15 @@
+IKARUS SPANVYR · Engineering Studio 0.5.0
+IKARUS Engineering & Research
+
+Original project material is licensed under the Apache License, Version 2.0.
+Third-party material retains its own terms. No rights to trademarks are granted.
+The application, original engineering examples and release materials were
+developed with AI assistance. See Docs/Contributions.md and Docs/Assets.md.
+
+The optional FreeCAD and Open CASCADE geometry stack is installed separately.
+No third-party kernel, Apple SDK, font, Python interpreter or Git executable
+is provided. Names identify the corresponding upstream projects. No endorsement
+or trademark license is implied. See Docs/Dependencies.md for terms.
+
+These examples are analytical calculations and explicitly simulated records.
+They convey no professional approval, physical validation or safe load rating.

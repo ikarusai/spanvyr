@@ -1,0 +1,190 @@
+{
+  "after" : {
+    "center_m" : [
+      -0.07988621124205485,
+      0.05878097093748089,
+      -3.859431111599006e-20
+    ],
+    "mass_kg" : 2.458074450593753,
+    "results" : [
+      {
+        "actual" : 0.984165885773324,
+        "explanation" : "Within tolerance. Margin 0.0168341 mm",
+        "method" : "Euler–Bernoulli 0.3 · absolute peak, uniform section, prescribed loads",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 1,
+          "id" : "Tip travel",
+          "metric" : "deflection",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 43.30080000000001,
+        "explanation" : "Within tolerance. Margin 6.7092 g",
+        "method" : "Analytic volume × nominal density · one instance",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 50,
+          "id" : "Beam mass",
+          "metric" : "mass",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "g"
+      },
+      {
+        "actual" : 240,
+        "explanation" : "Within tolerance. Margin 0.01 mm",
+        "method" : "Local primitive envelope · X length, Y height, Z width",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 240,
+          "id" : "Span envelope",
+          "metric" : "length",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 38,
+        "explanation" : "Within tolerance. Margin 0.01 mm",
+        "method" : "Local primitive envelope · X length, Y height, Z width",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 38,
+          "id" : "Width envelope",
+          "metric" : "width",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 24,
+        "explanation" : "Within tolerance. Margin 0.01 mm",
+        "method" : "Local primitive envelope · X length, Y height, Z width",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 24,
+          "id" : "Height envelope",
+          "metric" : "height",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      }
+    ],
+    "revision" : "e8e73b9fd2b134fe118c953450ba89f056ba433f1e649b5acd06ad76101d8173",
+    "status" : "PASS"
+  },
+  "before" : {
+    "center_m" : [
+      -0.08034828158668374,
+      0.058542555688239975,
+      -3.8817544717394007e-20
+    ],
+    "mass_kg" : 2.443938450593753,
+    "results" : [
+      {
+        "actual" : 1.4034232807455664,
+        "explanation" : "Outside tolerance by 0.402423 mm",
+        "method" : "Euler–Bernoulli 0.3 · absolute peak, uniform section, prescribed loads",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 1,
+          "id" : "Tip travel",
+          "metric" : "deflection",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.001
+        },
+        "status" : "FAIL",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 29.16480000000003,
+        "explanation" : "Within tolerance. Margin 20.8452 g",
+        "method" : "Analytic volume × nominal density · one instance",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 50,
+          "id" : "Beam mass",
+          "metric" : "mass",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "g"
+      },
+      {
+        "actual" : 240,
+        "explanation" : "Within tolerance. Margin 0.01 mm",
+        "method" : "Local primitive envelope · X length, Y height, Z width",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 240,
+          "id" : "Span envelope",
+          "metric" : "length",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 38,
+        "explanation" : "Within tolerance. Margin 0.01 mm",
+        "method" : "Local primitive envelope · X length, Y height, Z width",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 38,
+          "id" : "Width envelope",
+          "metric" : "width",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      },
+      {
+        "actual" : 24,
+        "explanation" : "Within tolerance. Margin 0.01 mm",
+        "method" : "Local primitive envelope · X length, Y height, Z width",
+        "relation" : "≤",
+        "requirement" : {
+          "expected" : 24,
+          "id" : "Height envelope",
+          "metric" : "height",
+          "part" : "45712110-C197-4AC0-8041-000000000001",
+          "tolerance" : 0.01
+        },
+        "status" : "PASS",
+        "unit" : "mm"
+      }
+    ],
+    "revision" : "4c5bdb27dc05ecd42cf39189cb6db72f3cdeb88caf23087d83152b4193e459c3",
+    "status" : "FAIL"
+  },
+  "components" : [
+    {
+      "change" : "Changed",
+      "details" : [
+        "wall_mm  1 → 1.5",
+        "Same span and loading · peak 1.40342 mm → 0.98417 mm",
+        "Mass 29.16 g → 43.30 g"
+      ],
+      "id" : "45712110-C197-4AC0-8041-000000000001",
+      "name" : "Test beam"
+    }
+  ],
+  "parametersChanged" : false,
+  "viewsChanged" : false
+}

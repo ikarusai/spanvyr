@@ -1,0 +1,118 @@
+{
+  "id" : "45712110-C197-4AC0-8041-000300000000",
+  "note" : "Concept bearing plate. All holes are along Y. Requires local FreeCAD.",
+  "parts" : [
+    {
+      "features" : [
+        {
+          "allEdges" : false,
+          "amount" : 0.01,
+          "axis" : "Y",
+          "id" : "45712110-C197-4AC0-8041-550000000000",
+          "kind" : "fillet",
+          "offset" : [
+            0,
+            0
+          ],
+          "suppressed" : false
+        },
+        {
+          "allEdges" : false,
+          "amount" : 0.016,
+          "axis" : "Y",
+          "id" : "45712110-C197-4AC0-8041-550000000001",
+          "kind" : "hole",
+          "offset" : [
+            0,
+            0
+          ],
+          "suppressed" : false
+        },
+        {
+          "allEdges" : false,
+          "amount" : 0.005,
+          "axis" : "Y",
+          "id" : "45712110-C197-4AC0-8041-550000000002",
+          "kind" : "hole",
+          "offset" : [
+            -0.045,
+            -0.024
+          ],
+          "suppressed" : false
+        },
+        {
+          "allEdges" : false,
+          "amount" : 0.005,
+          "axis" : "Y",
+          "id" : "45712110-C197-4AC0-8041-550000000003",
+          "kind" : "hole",
+          "offset" : [
+            -0.045,
+            0.024
+          ],
+          "suppressed" : false
+        },
+        {
+          "allEdges" : false,
+          "amount" : 0.005,
+          "axis" : "Y",
+          "id" : "45712110-C197-4AC0-8041-550000000004",
+          "kind" : "hole",
+          "offset" : [
+            0.045,
+            -0.024
+          ],
+          "suppressed" : false
+        },
+        {
+          "allEdges" : false,
+          "amount" : 0.005,
+          "axis" : "Y",
+          "id" : "45712110-C197-4AC0-8041-550000000005",
+          "kind" : "hole",
+          "offset" : [
+            0.045,
+            0.024
+          ],
+          "suppressed" : false
+        }
+      ],
+      "finish" : "cobalt",
+      "group" : "Components",
+      "hidden" : false,
+      "id" : "45712110-C197-4AC0-8041-000300000001",
+      "kind" : "plate",
+      "locked" : false,
+      "material" : {
+        "density" : 2700,
+        "limit" : 200000000,
+        "modulus" : 69000000000,
+        "name" : "Aluminium",
+        "poisson" : 0.33
+      },
+      "name" : "Bearing plate",
+      "pose" : {
+        "angles" : [
+          0,
+          0,
+          0
+        ],
+        "origin" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "size" : {
+        "height" : 0.012,
+        "length" : 0.12,
+        "profile" : "solid",
+        "radius" : 0.02,
+        "wall" : 0.003,
+        "width" : 0.075
+      }
+    }
+  ],
+  "title" : "Bearing plate",
+  "version" : 1
+}

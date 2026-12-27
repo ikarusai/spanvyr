@@ -1,0 +1,11 @@
+# Local compilation and generated exports
+.DS_Store
+.build/
+Build/
+DerivedData/
+Deliverables/
+*.app/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+*.pyc

@@ -1,0 +1,1823 @@
+{
+  "instances" : [
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Crossbeam",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000001"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Left foot",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000002"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Left upright",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000003"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Left saddle",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000004"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Left stop",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000005"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Left back pad",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000006"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Left front pad",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000007"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Right foot",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000008"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Right upright",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000009"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Right saddle",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000010"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Right stop",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000011"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Right back pad",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000012"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Right front pad",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000013"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Base plate",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000014"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Sled",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000015"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Front guide",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000016"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Rear guide",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000017"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Yoke",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000018"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Stem",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000019"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Test mass",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000020"
+    },
+    {
+      "copy" : 1,
+      "hidden" : false,
+      "name" : "Front inlay",
+      "part" : "E70A05D0-4EFD-4B58-8721-127000000021"
+    }
+  ],
+  "insufficient" : 0,
+  "options" : {
+    "kernel" : true,
+    "minimum_mm" : 0
+  },
+  "overlaps" : 0,
+  "pairs" : [
+    {
+      "a" : 0,
+      "b" : 3,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 4,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 2,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 5,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 6,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 3,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 14,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 14,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 15,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 16,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 17,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 18,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 19,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 0,
+      "kind" : "Touching",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 1.5,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 1.5,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 1.9999999999999716,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 2,
+      "common_mm3" : 0,
+      "gap_mm" : 5.999999999999972,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 5.999999999999972,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 5,
+      "common_mm3" : 0,
+      "gap_mm" : 10.000000000000004,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 6,
+      "common_mm3" : 0,
+      "gap_mm" : 10.000000000000004,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 10.000000000000004,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 10.000000000000004,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 14.000000000000002,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 14.000000000000002,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 14.000000000000002,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 14.000000000000002,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 14.000000000000005,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 14.000000000000005,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 15.999999999999972,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 18,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 16.999999999999996,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 15,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 18.768324379123438,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 16,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 18.768324379123438,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 4,
+      "common_mm3" : 0,
+      "gap_mm" : 20,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 20,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 14,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 22,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 4,
+      "common_mm3" : 0,
+      "gap_mm" : 26,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 26,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 14,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 36,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 15,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 37,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 17,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 41.999999999999986,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 46,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 17,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 49.999999999999986,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 54,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 15,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 55.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 16,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 55.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 6,
+      "common_mm3" : 0,
+      "gap_mm" : 56.00000000000001,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 56.00000000000001,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 57.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 15,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 63.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 66.12110101926613,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 74,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 16,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 75.2080447824566,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 14,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 78,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 81.54140052758476,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 14,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 86,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 86.00000000000003,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 88.29496021857649,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 91.23595782365635,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 92,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 92,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 92.00000000000003,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 92.00000000000003,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 93.9414711402797,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 93.9414711402797,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 94.59386872308374,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 95,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 95.60334722173695,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 98.01147891956329,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 98.01147891956329,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 98.0828731226813,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 98.0828731226813,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 102.04410811016969,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 102.9077256575035,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 103.07764064044154,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 104.47966309287183,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 5,
+      "common_mm3" : 0,
+      "gap_mm" : 106.07544484940895,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 6,
+      "common_mm3" : 0,
+      "gap_mm" : 106.07544484940895,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 106.07544484940895,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 106.07544484940895,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 108.16653826391968,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 8,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 110,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 3,
+      "common_mm3" : 0,
+      "gap_mm" : 112,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 112,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 5,
+      "common_mm3" : 0,
+      "gap_mm" : 112.538882169675,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 6,
+      "common_mm3" : 0,
+      "gap_mm" : 112.538882169675,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 112.538882169675,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 112.538882169675,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 113.20777358467927,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 113.86834503056592,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 115.7410903698423,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 115.99999999999999,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 1,
+      "common_mm3" : 0,
+      "gap_mm" : 117.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 117.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 120.10412149464317,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 120.10412149464317,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 122.9186723000212,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 124.85191228010885,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 126,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 9,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 126,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 129.55693729013512,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 129.55693729013512,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 129.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 129.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 0,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 131.99999999999997,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 5,
+      "common_mm3" : 0,
+      "gap_mm" : 132.45754036671525,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 6,
+      "common_mm3" : 0,
+      "gap_mm" : 132.45754036671525,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 132.45754036671525,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 132.45754036671525,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 133.47658970770868,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 4,
+      "common_mm3" : 0,
+      "gap_mm" : 138,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 138,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 139.78555004005239,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 139.78555004005239,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 142.63590010933433,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 144.08764693754978,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 144.08764693754978,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 150.00000000000003,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 151.3274595042156,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 151.36462598639088,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 151.36462598639088,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 151.38031576133008,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 152,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 10,
+      "b" : 13,
+      "common_mm3" : 0,
+      "gap_mm" : 152,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 13,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 152,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 7,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 155.65346125287417,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 156,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 156,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 156.00000000000003,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 156.00000000000003,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 156.3361762357005,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 156.3361762357005,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 157.54364474646383,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 11,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 158.0917455150648,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 12,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 158.0917455150648,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 158.15182578775372,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 159,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 161.59517319524122,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 162.00694429560727,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 162.00694429560727,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 162.0501465596375,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 162.0501465596375,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 164.62685078686286,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 165.27552752903256,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 166.02710622064097,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 168.29735589129143,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 170,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 170.88007490635064,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 171.69158395215536,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 174,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 19,
+      "common_mm3" : 0,
+      "gap_mm" : 177.1016657177453,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 177.68511473953018,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 178.77639665235455,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 18,
+      "common_mm3" : 0,
+      "gap_mm" : 178.77639665235455,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 178.932948335403,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 17,
+      "common_mm3" : 0,
+      "gap_mm" : 178.932948335403,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 183.35757415498273,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 183.35757415498273,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 20,
+      "common_mm3" : 0,
+      "gap_mm" : 186.9973261840928,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 191.73223516143548,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 191.73223516143548,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 193.75241933973368,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 15,
+      "common_mm3" : 0,
+      "gap_mm" : 197.25934705356804,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 16,
+      "common_mm3" : 0,
+      "gap_mm" : 197.25934705356804,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 200.5617112013158,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 14,
+      "common_mm3" : 0,
+      "gap_mm" : 200.5617112013158,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 256,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 271,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 271,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 271,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 271,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 276,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 276,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 284.00000000000006,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 286.00000000000006,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 286.00000000000006,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 290,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 290,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 290.68883707497264,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 290.68883707497264,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 291.171770609721,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 291.171770609721,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 291.171770609721,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 291.171770609721,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 291.4309523712264,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 291.4309523712264,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 292.30805667993485,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 292.30805667993485,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 296,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 296,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 2,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 297.13969778540195,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 8,
+      "common_mm3" : 0,
+      "gap_mm" : 297.13969778540195,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 304.10031239707735,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 3,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 304.10031239707735,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 304.10031239707735,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 9,
+      "common_mm3" : 0,
+      "gap_mm" : 304.10031239707735,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 1,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 308.577380894971,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 7,
+      "common_mm3" : 0,
+      "gap_mm" : 308.577380894971,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 11,
+      "common_mm3" : 0,
+      "gap_mm" : 319.72800940799664,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 4,
+      "b" : 12,
+      "common_mm3" : 0,
+      "gap_mm" : 319.72800940799664,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 5,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 319.72800940799664,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    },
+    {
+      "a" : 6,
+      "b" : 10,
+      "common_mm3" : 0,
+      "gap_mm" : 319.72800940799664,
+      "kind" : "Clear",
+      "method" : "Analytic boxes"
+    }
+  ],
+  "revision" : "4a22cedd76c7b7def530804a19417c9f2b1f80db12ec834594f9e3e98a362ea6",
+  "scope" : "Undeformed production instances including hidden copies. Zero minimum allows face contact. Positive common volume fails. Native roundoff band 1e-10 mm. OCCT uses its modeling tolerances.",
+  "status" : "PASS",
+  "touching" : 22,
+  "unsupported" : 0
+}

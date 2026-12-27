@@ -1,0 +1,7 @@
+# Preserve the exact bytes produced by the export tools.
+*.csv -text whitespace=cr-at-eol
+*.step -text -whitespace
+*.stl binary
+*.mp4 binary
+*.png binary
+*.pdf binary

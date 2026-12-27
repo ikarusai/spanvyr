@@ -1,0 +1,246 @@
+Selected lines from Tools/verify.sh --kernel --optimized
+
+IKARUS SPANVYR 0.5.0 · local verification
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+arm64
+macOS SDK 26.5
+swift-driver version: 1.148.6 Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+Target: arm64-apple-macosx26.0
+Python 3.9.6
+PASS · 116 system symbols resolve locally on this macOS
+PASS · source audit · 103 Swift files, approved import sets, fixed local Git and kernel processes, no matched network calls
+PASS · SDK, CLI, independent flange/web oracle, malformed input, reports, mesh exports and return codes
+PASS · typed Python project from scratch, reproducible UUIDs, box gap and simple span oracle
+PASS · Python syntax, shared assignments, comment preservation and code scope boundaries
+PASS · configuration ranking, span sweep and individual revision recovery
+PASS · linked designs, contact boundaries, independent envelope checks and SDK/CLI errors
+PASS · shared edit initial · FAIL · exit 1 · 53d360b6e96e07bf361bada32c1f630acbfdd1be0575d704df47f35229ee0c9b
+PASS · shared edit clear · PASS · exit 0 · 15c5a5ac433a36285d5d92b972269139d3dde15304dc9845e27a169ce564a2d3
+PASS · shared edit short · UNSUPPORTED · exit 1 · 68fe07bd5d39a638c2fe02e9360663b2dbd110d785a6df29b4f09d28e55ef936
+PASS · CLI and SDK matched all three model revisions, assignments, units, checks, JSON and Markdown
+PASS · scoped MCP parameter, envelope and fit tools with linked-edit rejection
+PASS · MCP stdio, handshake, scope denial, native report and simulation, no writes, independently reproduced proposal, calculator plugin
+Python 3.11.14
+Swift tests with release optimizations
+UDL · cantilever · n=2…32 · peak sample error mm ["3.1641e-03", "1.9775e-04", "1.2360e-05", "7.7248e-07", "4.8280e-08"]  · Pa ["1.6875e+05", "4.2188e+04", "1.0547e+04", "2.6367e+03", "6.5918e+02"]
+UDL · simple · n=2…32 · peak sample error mm ["3.1641e-03", "1.9775e-04", "1.2360e-05", "7.7248e-07", "4.8280e-08"]  · Pa ["1.6875e+05", "4.2188e+04", "1.0547e+04", "2.6367e+03", "6.5918e+02"]
+Projection · Flexure rig · visible lines [426, 777, 619] · 0.002 s
+Projection · Warren bridge · visible lines [268, 254, 62] · 0.003 s
+Projection · Angle bracket · visible lines [6, 7, 7] · 0 s
+Projection · Bearing plate · visible lines [132, 762, 132] · 0.002 s
+PASS · Native ↔ OCCT feature regeneration and STEP
+Metal · Apple M4 Pro · 20 warm wireframe frames · 1.87 ms/frame at 1000×700
+Swift Studio · 7196 checks · 0 failed
+PASS box 2400 mm³ 12 triangles
+PASS shell 780 mm³ 28 triangles
+PASS fillet 2391.415927 mm³ 828 triangles
+PASS chamfer 2380 mm³ 28 triangles
+PASS hole 2368.584073 mm³ 820 triangles
+PASS section 800 mm³ 32 triangles
+PASS ibeam 640 mm³ 44 triangles
+PASS cyl 785.398163 mm³ 1132 triangles
+PASS tube 282.743339 mm³ 2272 triangles
+PASS cone 261.799388 mm³ 4542 triangles
+PASS sphere 523.598776 mm³ 41188 triangles
+PASS extrude 2400 mm³ 12 triangles
+PASS loft 1400.0 mm³ 1040 triangles
+PASS revolve 18849.555922 mm³ 260 triangles
+PASS sweep 18849.555922 mm³ 260 triangles
+PASS union 3600 mm³ 12 triangles
+PASS subtract 1200 mm³ 12 triangles
+PASS intersect 1200 mm³ 12 triangles
+PASS · STEP re-import of 18 solids and invalid-hole rejection · FreeCAD 1.1.3 OCCT 7.8.1
+PASS · mirrored cubes stl volume mm³ 2000.0 extents 50 × 10 × 10 mm
+PASS · mirrored cubes obj volume mm³ 2000.0 extents 50 × 10 × 10 mm
+PASS · mirrored cubes step volume mm³ 2000.0 extents 50 × 10 × 10 mm
+PASS · moving only local X by 1 mm fails only the U location test
+PASS · component STEP readback, one closed solid, volume 34920.0 mm³
+PASS · candidate table 2925 rows, 4 feasible, 3 Pareto
+PASS · component STL 44 triangles, 240 × 24 × 38 mm, 34920 mm³
+PASS · both reports match independently derived displacement and mass
+PASS · Adjustable gantry · 21960 bytes
+PASS · Beam fixture · 22872 bytes
+PASS · Flexure rig · 21599 bytes
+PASS · EPQ coupon · 920 bytes
+PASS · Warren bridge · 5275 bytes
+PASS · Bearing plate - requires FreeCAD · 2706 bytes
+PASS · Angle bracket · 4183 bytes
+PASS · Design review - simulated trials · 26497 bytes
+PASS · eight examples · no manual records · four simulated dial values confirmed by independent rational calculation
+PASS · exact virtual work · 2592 stations, 31104 independent comparisons
+PASS · Warren · exact joint equilibrium / unit-load work · 13 nodes, 23 members, 327 numeric comparisons
+Centre uy -0.0738893309 mm · axial range -186.2068966 to 155.1724138 N · vertical reactions 60 N each
+PASS · 240 mm · 232 feasible · 43.3008 g · ('I', 38, 24, 1.5)
+PASS · 180 mm · 79 feasible · 41.9616 g · ('I', 40, 18, 2)
+PASS · Bill 2 records × 15 columns
+PASS · Beam 161 records × 29 columns
+PASS · Mixed 163 records × 29 columns
+PASS · Truss 6 records × 23 columns
+PASS · Experiments 5 records × 30 columns
+PASS · Variants 2 records × 25 columns
+PASS · Sweep 2925 records × 30 columns
+PASS · CSV shapes, units, labels, loads, uncertainty, challenge and numerical checks
+Timing · device Apple M4 Pro, one warmup per operation, nearest-rank percentiles
+Timing · Rig geometry and mass after changing depth · 100 samples · p50 0.132 ms · p95 0.133 ms
+Timing · Beam analysis plus diagram stations · 100 samples · p50 0.004 ms · p95 0.005 ms
+Timing · Warren 13 joints, 23 bars · 100 samples · p50 0.018 ms · p95 0.019 ms
+Timing · Light span grid, 2925 candidates · 21 samples · p50 3.129 ms · p95 3.279 ms
+Timing · Rig three-view drawing PDF · 21 samples · p50 7.935 ms · p95 8.422 ms
+Timing · Rig orbit and GPU readback, 1440 by 900 · 60 samples · p50 2.902 ms · p95 3.133 ms
+Timing · Beam shape, field, buffers, render and readback, 1440 by 900 · 60 samples · p50 3.789 ms · p95 3.974 ms
+Running workbench
+PASS · local socket reachable in control and denied in sandbox
+PASS · saved camera, filtered console and Markdown copy on a private pasteboard
+PASS · native report FAIL · 53d360b6e96e07bf361bada32c1f630acbfdd1be0575d704df47f35229ee0c9b
+PASS · native report PASS · 15c5a5ac433a36285d5d92b972269139d3dde15304dc9845e27a169ce564a2d3
+PASS · native report UNSUPPORTED · 68fe07bd5d39a638c2fe02e9360663b2dbd110d785a6df29b4f09d28e55ef936
+PASS · native shared edit, stale proposal rejection, undo, redo and annotated save/reopen
+PASS · native shared Python source, diagnostics, Tab, scope switching and atomic undo
+PASS · filter and edit engineering checks
+PASS · native entry, workbench · mixed units, links, 210 pairs, PNG, cases, undo, workshop and long span
+Running ide
+PASS · local socket reachable in control and denied in sandbox
+PASS · one visual dimension edit, generated literals and undo to original expression
+PASS · native approval and rejection
+PASS · sketch construction point persisted and undone
+PASS · native entry, IDE failure, code diagnostics, undo/redo, visual sync, simulation, checks, compare and export
+Running flow
+PASS · local socket reachable in control and denied in sandbox
+PASS · picked two components, orbited, panned, switched projection, zoomed and navigated by keyboard
+PASS · move, undo, redo, measure, edit and reopen
+PASS · open constrained sketch, change depth, undo
+PASS · in-app solid kernel and verified STEP under IP denial
+PASS · clicked deformed flange at x = 210 mm · material station 210 mm
+PASS · animated 20 frames in check build
+PASS · 180 N/m demo, displayed FE errors · 2 · 0.0010071 mm · 0.08057 MPa / 4 · 6.2946e-05 mm · 0.020143 MPa / 8 · 3.9341e-06 mm · 0.0050356 MPa / 16 · 2.4589e-07 mm · 0.0012589 MPa / 32 · 1.5368e-08 mm · 0.00031473 MPa
+PASS · toggled the FE demo and restored the point-load comparison without editing the project
+PASS · native simulation and diagrams
+PASS · optimization, comparison, sensitivity and challenge
+PASS · test-only manual input removed, four simulated readings, uncertainty plot, save and reopen
+PASS · native PDF surface · 2.27% dark samples
+PASS · native PDF surface · 4.73% dark samples
+PASS · export Technical drawing · PDF 58454 bytes
+PASS · export Engineering report · PDF 64621 bytes
+PASS · export STL mesh 210084 bytes
+PASS · export OBJ mesh 173346 bytes
+PASS · export STEP solids 78393 bytes
+PASS · export Bill of materials · CSV 4768 bytes
+PASS · export Static study · CSV 44306 bytes
+PASS · export All trials · CSV 1542 bytes
+PASS · export Saved variants · CSV 551 bytes
+PASS · export Configured sweep · CSV 827614 bytes
+PASS · native PDF view, scope and selection refresh, annotation, inventory, extensions, export
+PASS · native entry through StudioApp
+Running modeling
+PASS · local socket reachable in control and denied in sandbox
+PASS · actual outline selection, lock, undo, duplicate, delete, explode, section and restore
+PASS · edited the L sketch to a rectangular extrusion of 43,200 mm³, then restored its constraints
+PASS · drilled a 5 mm radius through-hole via native sheet, OCCT volume and history
+PASS · picked loaded bridge node, doubled force and response, disconnected-node error, restored study
+PASS · changed a search constraint, no stale winner, saved, applied and analyzed the 43.3008 g design
+PASS · native entry, modeling
+Running access
+PASS · local socket reachable in control and denied in sandbox
+PASS · workspace order, viewport semantics, Escape, Return, Tab, invalid edit, text and project undo/redo
+PASS · keyboard command palette and workspace shortcut
+PASS · focus viewport without clicking, camera value, keyboard datum measurement
+PASS · predicted, adjusted, opened 23 mm lesson in Experiment with computed 0.252486 mm and 205.344 g
+PASS · signed load reflected by the model and field after Return
+PASS · graph semantics, slider keyboard edits and accessible action, Reduce Motion, manual shape scale
+PASS · chart navigation by number and by next point
+PASS · typed notebook entries, calibrated, saved, cleared and removed test fixture
+PASS · typed annotation, drawing revision, undo, report page navigation and text alternative
+PASS · native entry, accessibility
+Running layouts
+PASS · local socket reachable in control and denied in sandbox
+PASS · five modes and seven secondary workspaces in four Mac window regimes plus large-text challenge and sheets
+PASS · native entry, layouts
+Running standalone
+PASS · local socket reachable in control and denied in sandbox
+PASS · 100 × 20 × 11 mm synthetic example · I 2218.333333 mm⁴ · tip 0.601052 mm · stress 2.479339 MPa
+PASS · seven projects, native geometry, numerical study, search and report without bridge. CAD-only file failed atomically.
+PASS · native entry, no optional bridge
+Running restore
+PASS · local socket reachable in control and denied in sandbox
+PASS · Open refused the reserved recovery path before prompting and kept all four simulated trials
+PASS · native launch recovered a detached project, Save As preserved simulated records and cleared owned recovery
+PASS · cancel preserved an edit and reopening the same path after Save used its final revision
+PASS · native entry, recovery
+PASS · shared edit initial · FAIL · exit 1 · 53d360b6e96e07bf361bada32c1f630acbfdd1be0575d704df47f35229ee0c9b
+PASS · shared edit clear · PASS · exit 0 · 15c5a5ac433a36285d5d92b972269139d3dde15304dc9845e27a169ce564a2d3
+PASS · shared edit short · UNSUPPORTED · exit 1 · 68fe07bd5d39a638c2fe02e9360663b2dbd110d785a6df29b4f09d28e55ef936
+PASS · app, CLI and SDK matched all three model revisions, assignments, units, checks, JSON and Markdown
+PASS · all requested suites completed
+
+Selected lines from the release and launch audit
+
+PASS · eight examples · no manual records · four simulated dial values confirmed by independent rational calculation
+PASS · Mac package file list, CRC and paths · 15 files
+PASS · extracted app passes strict signature verification
+NOTE · local app passes standard verification. Strict in-place verification objects to FinderInfo on its root.
+PASS · temporary copy passes strict verification without the Finder flag
+PASS · local bundle contents match extracted release, arm64 29 system link entries, no check harness
+PASS · Launch Services opened the non-instrumented 0.5.0 app and the new background instance exited normally
+
+Window captures before downsampling
+
+Configurations · 1440 × 900 pt · original SHA-256 290886d1210e5bbfaf88990d6320272eac8e791b3e594fd3f9eea3756ec23729
+SpanStudy · 1440 × 900 pt · original SHA-256 0a012f459030cd168089309dd84858e63f6e3e36d5c6767f759cfeef74c7f0a2
+SharedCode · 1440 × 900 pt · original SHA-256 e5a49509ff096af592e45289e424fb19911caaf31f50823adf1c3780174f3651
+SharedDiagnostic · 1440 × 900 pt · original SHA-256 ddbe17fce1ec5e744b40340a9a2a1b08cbafd982636cfca169c1048c32f2786a
+CodeGap · 1440 × 900 pt · original SHA-256 a01c7742be9386fc0c3b8405da0986b555783977308fd7535aee8bc624fc1249
+CodeClear · 1440 × 900 pt · original SHA-256 da0988ebf9a44a21afc33bc7cfe0e6fa3eb88d8a124badd73fd33e465dca09c1
+CodeShort · 1440 × 900 pt · original SHA-256 fe0c0cf66ab127e036d468fe6ec654e077149e42c102096f06633e16ead71907
+Gantry · 1440 × 900 pt · original SHA-256 203d6384b031dce327ec960e4f22d4a7702e3dfec298db16755841f037d31acb
+Parameters · 1440 × 900 pt · original SHA-256 b6d59b5bfd9438c232e6c00a1e2a8a2760a403441c3df8a6fd03754dbbc2d5b8
+Clashes · 1440 × 900 pt · original SHA-256 1066dbe37d956a4b87bf229347d4f2fecd6c2044f8c038588b8800bd08d43d36
+GuideSection · 810 × 551 pt · original SHA-256 f1394b4f38a9b0f0700217b2994af60a198c6d45f1ca4a6aef2f61577c2bb647
+Isolated · 1440 × 900 pt · original SHA-256 f6c7dbb1251561180f5dce40af1e0886ad3f8473cb48bed6abd93aeba89464c5
+Workshop · 1440 × 900 pt · original SHA-256 7eed3aeb88596a3abf1e199b2e18f7a4346487b46f77d2cb5901a4dafd03d752
+Clearance · 1440 × 900 pt · original SHA-256 bb1e7e4421e79c314a6dc07e02205c5d3466ccc70bc660574abb3873ac7fe603
+GantryChecks · 1440 × 900 pt · original SHA-256 24d103478c17775b6321b52c836aee3a3c45adcbb07e2963501d8c08eb4d08bf
+Envelope · 1440 × 900 pt · original SHA-256 ccf7c40a2c1ed1be7071d8662ae8c7eb7024bbade589c2e30c11e63fce2d8d3b
+Uplift · 1440 × 900 pt · original SHA-256 618a9be2b78bb27242428927fe5715483da76c0170254073a1d7e64e6db697f6
+EnvelopeDark · 1440 × 900 pt · original SHA-256 98d1f014a1e3d88ee68ab63fa3a38bb093f100dc4f44dbce809228165e73ea59
+Filters · 1440 × 900 pt · original SHA-256 506726e213b48fbe8fe2642f84f5be3513006bb04a650bced3d5df94d920bf31
+LongSpan · 1440 × 900 pt · original SHA-256 0d66b3d923c9ad0ede5f7bf600cda2405904cbca5d6dedfdb6aa58ff845ae0b6
+Points · 890 × 573 pt · original SHA-256 13db6ad7410a2f2a27d55275e9edfa22db2bc19b9d337429f0a9841f6da00d3f
+Fixture · 1440 × 900 pt · original SHA-256 052b02cfc2b2c5f1d8a92027bd6f052342c02a19e8521470e3ef396fa45ae3b5
+Fail · 1440 × 900 pt · original SHA-256 cd594ceab0fba0cad590772b5293dc65632c73fcb0c6d7e10dc24d0ef42cd02f
+Regenerated · 1440 × 900 pt · original SHA-256 fff97c624be5fe120275812c26a4965bee83f12a42857ceab94cbf50552da16f
+Pass · 1440 × 900 pt · original SHA-256 9bdb902fd984542a22521ef7ebdf3abe8c1e7c4405b3ebb8c7aa0acd5856995a
+Variants · 1440 × 900 pt · original SHA-256 c9efd1cdb4d8c98314f6b10fa6e0adbeb05088e53efbd4c1a3e66c2585718c31
+Solved · 1440 × 900 pt · original SHA-256 a244750ba2ea7be24d01c143324cf0c08d242966b55760048edde41284a50c3d
+Manufacture · 1440 × 900 pt · original SHA-256 0c070bb1edff6c2184f639aaeda79a99805d5211dd65967bdc89f68b75cb3c1b
+Night · 1440 × 900 pt · original SHA-256 713f18976278fd46da3026f390c2d80c8948c2313dcfe575758c50e5b9a02d39
+Revision · 890 × 661 pt · original SHA-256 12e6c21ec530078efa37ab5c41201253783de6546459bd0edeea89216111dd2a
+Proposal · 530 × 425 pt · original SHA-256 f518efcdb11953eea7b164e81a3a62cdff04c9bca6505bfb997fb4a79a60fc47
+Evidence · 1440 × 900 pt · original SHA-256 9ef752aa5d4770626c3967ec7e79d63561837e094a4d68da68c2342942b91016
+Search · 1440 × 900 pt · original SHA-256 58889b8e0c694d9537d76aeb87a772a6791296f3189ad02b9fa07215f7c02f43
+Diagnostics · 1440 × 900 pt · original SHA-256 6923c7a7b770f50c655fe41af5909c4af395ed79398c082deee6958a2a8c503e
+Design · 1440 × 900 pt · original SHA-256 c52a7731073342604aaac1c95b0298e4c84bf210dcecfdbfdf2bfe3e0e1913aa
+Assembly · 1440 × 900 pt · original SHA-256 9d70507b0d08ee0706a68821f1292f691b5365c8a48b10bc4c239316d480acb2
+Sketch · 890 × 573 pt · original SHA-256 b0970cecd76431b3f6217256b33fc3ea23603307ccff7344c786be004f3827d6
+Bearing · 1440 × 900 pt · original SHA-256 dc680e872f2c12b98f79ea7dc362aad7e4911984a6a69077b80ce6d94a92659e
+Simulation · 1440 × 900 pt · original SHA-256 b7184f3447828abed10d3336f0dcdf726eee5729a32b1af28299236d2c5e8792
+Shear · 1440 × 900 pt · original SHA-256 f716500afc6c65ede9357500221f88f337b17d7979ff930a1460af9bcd795caa
+Bridge · 1440 × 900 pt · original SHA-256 b856d6244d00d2cb5b8645ead6c172b525e626721da7c8867418636512682b3d
+Elements · 530 × 507 pt · original SHA-256 e723ffbdecb25bd5b054bb97a6f6876c299b420ded50ef04eba565845df0ceb9
+Convergence · 530 × 535 pt · original SHA-256 7a391fec59fefa9a54e1a51e9af57fd74ab3157465cedb34d68481e92e43ce93
+Optimize · 1440 × 900 pt · original SHA-256 f9b69b8aba015f24e6d63e5a18c795ff47cf68e87929c04a687f8dd995c17a24
+Compare · 1440 × 900 pt · original SHA-256 68744ed5b92385537a9ed972c0a72b12510fbd5082b4ac0551b84fff09aeee48
+Sensitivity · 1440 × 900 pt · original SHA-256 9193b1bf8bca90dd7224287e50a8011552c21786a278c6ae01d84950bb09bdf0
+Challenge · 1440 × 900 pt · original SHA-256 1c60eb6610b8e7e25544bf81a7f6ba2a45b4d04dcf8a255d7279672c7ae2cd65
+Experiment · 1440 × 900 pt · original SHA-256 55998fbbbc66b628c7512a6bfdca920c9752238c61639e18a141b4047442856a
+Drawing · 1440 × 900 pt · original SHA-256 f7436f6a3ffd9f42737afc5f46e20b95fdc66ee7cbe68c7bcb5f71edc7d4cb06
+Report · 1440 × 900 pt · original SHA-256 df257ed6f54a30d5de7537760cf068dd59391010858b6a65eaff2a0af149bbe4
+Large-Equations · 650 × 576 pt · original SHA-256 15a4520a3406e5add9f61f26e1181bbacdd098c6d133a2e34d3a9c1f6d7eef23
+Large-Experiment · 960 × 682 pt · original SHA-256 dee73e2ce2b91b877e6d8e56cfb81462595e79789af73b2d9236ce9d3be9ab39
+Compact-Simulation · 960 × 682 pt · original SHA-256 875bb2c2adb00d3d7cd3d7ed8dc03caebe56de83ac03f7b3c32943a7ad854198
+Light-Design · 1200 × 770 pt · original SHA-256 73b47b4ca555c6191796e0e7ced52e3b3d68c352a84b9eb5175e5a5c10df385c
+Portrait-Assembly · 980 × 1120 pt · original SHA-256 95dfdf0485f36a6b480593e0d2b4413fb988cac316bcc7e64422aea080a72ae8
+Loads-Back · 1440 × 900 pt · original SHA-256 b1126f4bc6c67b9f3e3639e20fc633b654f5178947e097ed7f263c3017934b3d
+Loads-Top · 1440 × 900 pt · original SHA-256 b6f3271df60b67ffce25b52835a9ae0068634ab953b7d7f5792281d092a96a79
+Loads-Bottom · 1440 × 900 pt · original SHA-256 626f18bf12da7095ff7b5488077896c64553641a669878892f88e0777fa0a9ca

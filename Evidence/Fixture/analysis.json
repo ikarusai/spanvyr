@@ -1,0 +1,61 @@
+{
+  "input" : {
+    "finish" : "cobalt",
+    "group" : "Specimen",
+    "hidden" : false,
+    "id" : "45712110-C197-4AC0-8041-000000000001",
+    "joint" : {
+      "axis" : "Y",
+      "childAnchor" : "−X",
+      "kind" : "Rigid",
+      "parent" : "45712110-C197-4AC0-8041-000000000002",
+      "parentAnchor" : "+X",
+      "value" : 0
+    },
+    "kind" : "beam",
+    "load" : {
+      "couple" : 0,
+      "distributed" : 0,
+      "force" : 10,
+      "fraction" : 1,
+      "support" : "cantilever"
+    },
+    "locked" : false,
+    "material" : {
+      "density" : 1240,
+      "limit" : 35000000,
+      "modulus" : 3000000000,
+      "name" : "PLA",
+      "poisson" : 0.35
+    },
+    "name" : "Test beam",
+    "pose" : {
+      "angles" : [
+        0,
+        0,
+        0
+      ],
+      "origin" : [
+        0,
+        0.032,
+        0
+      ]
+    },
+    "size" : {
+      "height" : 0.024,
+      "length" : 0.24,
+      "profile" : "iBeam",
+      "radius" : 0.02,
+      "wall" : 0.0015,
+      "width" : 0.038
+    }
+  },
+  "mass_g" : 43.30080000000001,
+  "method" : "Euler–Bernoulli 0.3 · small-deflection static bending, prescribed loads, no self-weight",
+  "peak_MPa" : 1.8453110358249831,
+  "peak_mm" : 0.984165885773324,
+  "revision" : "e8e73b9fd2b134fe118c953450ba89f056ba433f1e649b5acd06ad76101d8173",
+  "warnings" : [
+
+  ]
+}
